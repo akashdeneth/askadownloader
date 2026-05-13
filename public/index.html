@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASKA Multi Downloader 🔥</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+<div class="container">
+
+    <!-- SITE HEADER -->
+    <header class="header">
+        <h1>ASKA Downloader 🔥</h1>
+        <button class="theme-btn" onclick="toggleTheme()">🌙 Dark/Light</button>
+    </header>
+
+    <!-- SOCIAL MEDIA MENU BAR -->
+    <nav class="social-menu">
+        <button onclick="showTab('tiktok')" class="active">🎵 TikTok</button>
+        <button onclick="showTab('youtube')">▶️ YouTube</button>
+        <button onclick="showTab('instagram')">📸 Instagram</button>
+        <button onclick="showTab('facebook')">📘 Facebook</button>
+    </nav>
+
+    <!-- CONTENT AREA -->
+    <div class="content">
+
+        <!-- TikTok -->
+        <div id="tiktok" class="tab active">
+            <div class="card">
+                <h2>TikTok Downloader</h2>
+                <input id="tiktokUrl" placeholder="Paste TikTok link">
+                <button onclick="downloadPlatform('tiktok')">Download</button>
+                <div id="tiktokResult" class="result"></div>
+            </div>
+        </div>
+
+        <!-- YouTube -->
+        <div id="youtube" class="tab">
+            <div class="card">
+                <h2>YouTube Downloader</h2>
+                <input id="youtubeUrl" placeholder="Paste YouTube link">
+                <button onclick="downloadPlatform('youtube')">Download</button>
+                <div id="youtubeResult" class="result"></div>
+            </div>
+        </div>
+
+        <!-- Instagram -->
+        <div id="instagram" class="tab">
+            <div class="card">
+                <h2>Instagram Downloader</h2>
+                <input id="instagramUrl" placeholder="Paste Instagram link">
+                <button onclick="downloadPlatform('instagram')">Download</button>
+                <div id="instagramResult" class="result"></div>
+            </div>
+        </div>
+
+        <!-- Facebook -->
+        <div id="facebook" class="tab">
+            <div class="card">
+                <h2>Facebook Downloader</h2>
+                <input id="facebookUrl" placeholder="Paste Facebook link">
+                <button onclick="downloadPlatform('facebook')">Download</button>
+                <div id="facebookResult" class="result"></div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

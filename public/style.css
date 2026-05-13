@@ -1,0 +1,99 @@
+/* BASIC */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+body.dark { background: #111; color: #fff; }
+body.light { background: #f5f5f5; color: #111; }
+
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px; /* space under site name */
+}
+.header h1 { margin: 0; font-size: 2.2em; }
+.theme-btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #444;
+    color: #fff;
+    transition: 0.3s;
+}
+.theme-btn:hover { background: #ff0050; }
+
+/* SOCIAL MEDIA MENU BAR */
+.social-menu {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px; /* space below social bar */
+    flex-wrap: wrap;
+}
+.social-menu button {
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #222;
+    color: #fff;
+    font-size: 1em;
+    transition: 0.3s;
+}
+.social-menu button.active,
+.social-menu button:hover { background: #ff0050; }
+
+/* CONTENT CARDS */
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    padding: 40px; /* more padding inside card */
+    border-radius: 18px;
+    margin-bottom: 50px; /* spacing between cards */
+}
+
+.card input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    margin: 20px 0; /* more space above/below input */
+}
+
+.card button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    background: #ff0050;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.card button:hover { background: #e60045; }
+
+/* VIDEO / THUMBNAIL */
+video, .thumbnail {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 14px;
+    margin-top: 25px; /* more spacing above video */
+}
+
+/* RESULT */
+.result .loading { color: #ffcc00; font-weight: bold; margin-top: 15px; }
+
+/* TABS */
+.tab { display: none; }
+.tab.active { display: block; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .social-menu { flex-direction: column; align-items: stretch; margin-bottom: 30px; }
+    video, .thumbnail { width: 100%; max-width: 100%; }
+}
